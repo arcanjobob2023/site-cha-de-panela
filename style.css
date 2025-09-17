@@ -1,0 +1,89 @@
+body {
+
+ font-family: Arial, sans-serif;
+ background-color: #f8f8f8;
+ color: #333;
+ margin: 0;
+ padding: 0;
+
+}
+
+.container {
+
+ max-width: 800px;
+ margin: 20px auto;
+ padding: 20px;
+ background-color: #fff;
+ border-radius: 8px;
+ box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+}
+
+.painel-opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px; /* Adiciona espaçamento entre os botões */
+    margin-top: 20px;
+}
+.painel-opcoes .btn {
+    flex-grow: 1; /* Faz os botões crescerem para preencher o espaço */
+    text-align: center;
+}
+
+.btn {
+    color: white; /* Garante que os botões tenham cor de texto branca */
+}
+.btn, .btn-escolher {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff69b4;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover, .btn-escolher:hover {
+    background-color: #ca0870;
+}
+
+.presente {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.presente img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Aplica a imagem de fundo APENAS ao body que tiver a classe 'pagina-login' */
+body.pagina-login {
+    background-image: url('img/noivos.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh;
+}
+
+/* Aplica o fundo transparente APENAS ao container que estiver DENTRO de um body com a classe 'pagina-login' */
+.pagina-login .container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* --- FIM DOS ESTILOS ESPECÍFICOS --- */
+

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Confirmação de Presença</h1>
+    </header>
+    <main class="container">
+        <form action="#" method="POST" id="form-confirmacao">
+            <label for="nome">Seu Nome Completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome..." required>
+            
+            <button type="submit" class="btn">Confirmar</button>
+        </form>
+    </main>
+    <script>
+        // Este script seria um exemplo para buscar na lista.
+        // A lógica de busca e confirmação precisará de um backend.
+        const form = document.getElementById('form-confirmacao');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nome = document.getElementById('nome').value;
+            alert(`Obrigado, ${nome}! Seu presente foi reservado.`);
+            // Aqui a lógica para enviar os dados ao backend
+        });
+    </script>
+</body>
+</html>
